@@ -90,7 +90,7 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
 </p>
 
 <p align="center">
-  <i>Always learning. Always evolving. Always aiming higher.</i>
+  <i>∇VII ΔVIII</i>
 </p>
 
 <div align="center">
