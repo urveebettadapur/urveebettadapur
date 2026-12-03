@@ -14,21 +14,20 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
 
 <h2 align="center">🛠️ TECH STACK</h2>
 
-### 💻 Programming Languages
+### Programming Languages
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,java,c" />
 </p>
 
-### 🌐 Web Development & Backend
+### Web Development & Backend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,ts,nextjs,tailwind" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=html" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
-### 🤖 AI, Machine Learning & Data
+### AI, Machine Learning & Data
 
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
@@ -36,13 +35,17 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-B33875?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
 </p>
 
-### 🗄️ Database & Tools
+### Database & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,git,github,aws,figma" />
+</p>
+
+### AI Tools
+
+<p align="center">
   <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 </p>
