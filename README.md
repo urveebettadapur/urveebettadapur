@@ -53,13 +53,12 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
 ## 📈 GITHUB STATISTICS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=urveebettadapur&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=800020&icon_color=9B2948&text_color=B07A89" />
+  <img src="https://github-stats-extended.vercel.app/api?username=urveebettadapur&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=800020&icon_color=9B2948&text_color=B07A89" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img height="220" src="https://github-readme-stats.vercel.app/api/top-langs/?username=urveebettadapur&layout=pie&hide_border=true&bg_color=00000000&title_color=800020&text_color=B07A89" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=urveebettadapur&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=800020&text_color=B07A89" alt="Top Languages" />
 </p>
-
 ---
 <h2 align="center">🐍 CONTRIBUTION GRAPH</h2>
 
@@ -79,7 +78,7 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
   <a href="https://www.linkedin.com/in/urvee-s-bettadapur-37786332b/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="50" />
   </a>
-  
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:urveesbettadapur@gmail.com">
     <img src="https://img.icons8.com/fluency/48/gmail.png" width="50" />
   </a>
