@@ -79,7 +79,7 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
   <a href="https://www.linkedin.com/in/urvee-s-bettadapur-37786332b/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="50" />
   </a>
-  &nbsp;&nbsp;&nbsp;
+  
   <a href="mailto:urveesbettadapur@gmail.com">
     <img src="https://img.icons8.com/fluency/48/gmail.png" width="50" />
   </a>
