@@ -70,12 +70,6 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=urveebettadapur&color=800020&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
----
-
 <h2 align="center">🔗 CONNECT WITH ME</h2>
 
 <p align="center">
@@ -93,3 +87,5 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
 </p>
 
 <div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=urveebettadapur&style=pixel" alt="" width="1" height="1" />
