@@ -83,10 +83,6 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
   <a href="mailto:urveesbettadapur@gmail.com">
     <img src="https://img.icons8.com/fluency/48/gmail.png" width="50" />
   </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/urveebettadapur">
-    <img src="https://skillicons.dev/icons?i=github" width="50" />
-  </a>
 </p>
 
 <p align="center">
