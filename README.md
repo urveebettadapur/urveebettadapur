@@ -50,36 +50,6 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 </p>
 
----
-## 🚀 FEATURED PROJECTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <img src="./assets/bluejury-ai.svg" width="100%" alt="BlueJury AI project card" />
-</td>
-<td width="50%" valign="top">
-  <img src="./assets/digital-citizen-assistant.svg" width="100%" alt="Digital Citizen Assistant project card" />
-</td>
-</tr>
-<tr>
-<td colspan="2">
-  <img src="./assets/pulseops.svg" width="100%" alt="PulseOps project card" />
-</td>
-</tr>
-</table>
-
-<h2 align="center">📜 CERTIFICATIONS</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Anthropic-AI%20Fluency-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/IBM-Responsible%20AI-1261FE?style=for-the-badge&logo=ibm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-Generative%20AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Simplilearn-RAG%20Course-B33875?style=for-the-badge" />
-</p>
-
----
-
 ## 📈 GITHUB STATISTICS
 
 <p align="center">
