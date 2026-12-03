@@ -53,10 +53,6 @@ I'm a developer driven by curiosity, ambition, and the pursuit of excellence. I 
 ## 📈 GITHUB STATISTICS
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=urveebettadapur&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=800020&icon_color=9B2948&text_color=B07A89" alt="GitHub Stats" />
-</p>
-
-<p align="center">
   <p align="center">
   <img width="380" src="https://github-stats-extended.vercel.app/api/top-langs/?username=urveebettadapur&layout=donut-vertical&langs_count=6&hide_border=true&bg_color=00000000&title_color=800020&text_color=B07A89" alt="Top Languages" />
 </p>
